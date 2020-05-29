@@ -16,4 +16,15 @@ org.springframework.cloud.gateway.discovery.GatewayDiscoveryClientAutoConfigurat
 
 **GatewayClassPathWarningAutoConfiguration**
 
-用于检查spring-cloud是否错误的导入spring-boot-starter-web，[链接]( https://github.com/beifei1/spring-cloud-gateway/blob/2.0.x/spring-cloud-gateway-core/src/main/java/org/springframework/cloud/gateway/config/GatewayClassPathWarningAutoConfiguration.java)
+加载检查spring-cloud是否错误的导入spring-boot-starter-web，[链接]( https://github.com/beifei1/spring-cloud-gateway/blob/2.0.x/spring-cloud-gateway-core/src/main/java/org/springframework/cloud/gateway/config/GatewayClassPathWarningAutoConfiguration.java)
+
+**GatewayLoadBalancerClientAutoConfiguration**
+
+加载负载均衡自动化配置 [链接](https://github.com/beifei1/spring-cloud-gateway/blob/2.0.x/spring-cloud-gateway-core/src/main/java/org/springframework/cloud/gateway/config/GatewayLoadBalancerClientAutoConfiguration.java)
+
+**GatewayRedisAutoConfiguration**
+
+Redis自动化配置，利用RedisRatelimit实现限流功能，gateway自身限流功能，此外还可以通过令牌桶算法自定义fitler实现限流 [链接](https://github.com/beifei1/spring-cloud-gateway/blob/2.0.x/spring-cloud-gateway-core/src/main/java/org/springframework/cloud/gateway/config/GatewayRedisAutoConfiguration.java)
+
+**GatewayAutoConfiguration**
+
